@@ -5,7 +5,7 @@ de análisis numérico del segundo cuatrimestre de 2026 en la FCEN, UBA.
 
 # Organización
 
-Una carpeta por entrega con el código correspondiente, enuniciado e informe (si aplica).
+Una carpeta por entrega con el código correspondiente, enunciado e informe (si aplica).
 
 # Herramientas
 
